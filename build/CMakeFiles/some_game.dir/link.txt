@@ -1,0 +1,1 @@
+/usr/bin/g++ -g -rdynamic -Wl,--dependency-file=CMakeFiles/some_game.dir/link.d CMakeFiles/some_game.dir/main.cpp.o -o some_game  -lglfw

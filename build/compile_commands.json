@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/nikodem/Videos/opengl/OpenGl4.6/build",
+  "command": "/usr/bin/g++   -g -o CMakeFiles/some_game.dir/main.cpp.o -c /home/nikodem/Videos/opengl/OpenGl4.6/main.cpp",
+  "file": "/home/nikodem/Videos/opengl/OpenGl4.6/main.cpp",
+  "output": "CMakeFiles/some_game.dir/main.cpp.o"
+}
+]

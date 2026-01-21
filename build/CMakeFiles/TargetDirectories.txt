@@ -1,0 +1,3 @@
+/home/nikodem/Videos/opengl/OpenGl4.6/build/CMakeFiles/some_game.dir
+/home/nikodem/Videos/opengl/OpenGl4.6/build/CMakeFiles/edit_cache.dir
+/home/nikodem/Videos/opengl/OpenGl4.6/build/CMakeFiles/rebuild_cache.dir
