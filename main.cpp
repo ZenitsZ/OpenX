@@ -17,6 +17,12 @@ void framebuffer_size_callback(GLFWwindow* window, int w, int h){
     glViewport(0, 0, w, h);
 }
 
+float vertices[] = {
+    -0.5f, 0.5f, 0.0f,
+    0.5f, -0.5f, 0.0f,
+    0.0f, 0.5f, 0.0f
+};
+
 int main()
 {
     using std::cout;
